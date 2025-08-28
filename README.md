@@ -33,7 +33,7 @@ This project is a social media chat analyzer built with Python and Streamlit. Th
 
 1. Clone the repository:
 ```
-gh repo clone Gaur2526/Whatsapp-Chat-Analyzer
+gh repo clone Raman0101/Whatsapp-Chat-Analyser
 ```
 
 2. Navigate to the project directory:
